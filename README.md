@@ -1,116 +1,22 @@
-<div align="center">
-  
-# 👋 Hi, I'm Caroline
+<a href="https://carolinesong-portfolio.vercel.app"><img src="images/header.png" width="100%" alt="Caroline Song, next to a drawing of a four-floor museum. Opens my portfolio."></a>
 
-### Biomedical Engineering @ Georgia Tech | Pre-Dental 
+Hi, I'm Caroline. I study biomedical engineering at Georgia Tech, and I'm preparing for dental school. I started out in computer engineering, so I still like building things. Most of my research is on brain scans.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-4A90E2?style=flat-square&logo=google-chrome&logoColor=white)](https://eportfolio-rose-one.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-ysong639@gatech.edu-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ysong639@gatech.edu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itscarolinesong/)
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://pypi.org/project/brain-striatum-seg/"><img src="images/brain.png" width="100%" alt="Brain scans"></a><br><b><a href="https://pypi.org/project/brain-striatum-seg/">brain-striatum-seg</a></b><br>A Python package that finds the striatum, a small area deep in the brain, in PET scans. Doctors look at it to help diagnose Parkinson's disease. I presented a poster on this work at IEEE ISBI 2024 in Athens.</td>
+<td width="50%" valign="top"><a href="https://github.com/itscarolinesong/DocuBridge.ai"><img src="images/docubridge.png" width="100%" alt="DocuBridge.ai"></a><br><b><a href="https://github.com/itscarolinesong/DocuBridge.ai">DocuBridge.ai</a></b><br>Reads faxed medical records so doctors don't have to retype them. Made at HackGT 12.</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://chatforchange.vercel.app"><img src="images/chat-for-change.png" width="100%" alt="Chat for Change"></a><br><b><a href="https://chatforchange.vercel.app">Chat for Change</a></b><br>The website for a nonprofit that shares health resources with people facing housing instability in Atlanta.</td>
+<td valign="top"><a href="https://tomatl-theta.vercel.app"><img src="images/tom-atl.png" width="100%" alt="TOM:ATL"></a><br><b><a href="https://tomatl-theta.vercel.app">TOM:ATL</a></b><br>An accessible website for people who make assistive technology in Atlanta.</td>
+</tr>
+<tr>
+<td valign="top"><img src="images/rootnote.png" width="100%" alt="RootNote"><br><b>RootNote</b><br>Turns a bass recording into tabs. Still in progress.</td>
+<td valign="top"><img src="images/frame-of-mind.png" width="100%" alt="Frame of Mind"><br><b>Frame of Mind</b><br>A place to keep track of the art I've seen in museums.</td>
+</tr>
+</table>
 
-</div>
+I mostly use Python, PyTorch, JavaScript and Next.js.
 
----
-
-## 🚀 About Me
-
-I'm a sophomore studying **Biomedical Engineering** at Georgia Tech. I'm passionate about creating technology that bridges the gap between complex engineering and real-world humanitarian impact.
-
-- 🔬 Published researcher: Presented at **IEEE ISBI 2024** in Greece on deep learning for medical imaging
-- 🧠 Currently building **brain-computer interfaces** for accessible cursor control
-- 💼 Seeking **Summer 2026 internships** in embedded systems, ML/AI, hardware, software engineering, or healthtech
-
----
-
-## 🔭 Current Projects
-
-### [Synapse X - EEG Cursor Control System](https://gtsynapsex.com/)
-Building an end-to-end ML pipeline for brain-computer interfaces using OpenBCI hardware
-- **Tech**: Python, ML (LDA/SVM), Signal Processing (PSD, CCA), Real-time Systems
-- **Goal**: 70% accuracy, <2s response latency for 4-directional cursor control
-- **Timeline**: Demo December 2025
-
-### [TOM:ATL Accessible Website](https://tomatl-theta.vercel.app/)
-Production-ready platform connecting makers with individuals needing assistive technology
-- **Tech**: Next.js, React, Google Sheets API, WCAG Compliance
-- **Impact**: Serving 3 university campuses (Georgia Tech, Emory, KSU)
-- **Features**: 6 accessibility features including text-to-speech, dynamic sizing, color inversion
-
----
-
-## 🏆 Featured Research & Work
-
-### 🩺 Deep Learning for Medical Imaging
-**Striatum Segmentation Model** | *Aug 2023 - Present*
-- Presented "Striatum Segmentation Deep Learning Model in F-18 FP-CIT PET/CT Images" at **21st International Symposium on Biomedical Imaging (ISBI)**, Greece 2024
-- Processed and analyzed **600+ PET/CT scan datasets** to validate automated segmentation accuracy
-- **Tech**: PyTorch, nnU-Net, Medical Image Processing
-
-### 💻 Healthcare AI & Privacy
-**DocuBridge.ai - Secure Local OCR System** | *HackGT 12*
-- Built fully local OCR platform processing medical records with **100% on-device computation** to ensure patient privacy
-- Reduced physician documentation time by eliminating redundant retyping of faxed EMRs into pathology reports
-- Implemented custom regex patterns for field extraction across varied EMR formats with AI-powered refinement
-- **Tech**: React, TypeScript, Next.js, Tesseract.js, Ollama, Cedar OS
-- **Impact**: Zero data transmission, customizable for multiple EMR formats, secure PDF export
-- [View Project](https://devpost.com/software/docubridge-ai)
-
----
-
-## 🛠️ Technical Skills
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
-
-### AI/ML & Data Science
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-
-### Web Development
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-
----
-
-## 💼 What I'm Looking For
-
-I'm actively seeking **Summer 2026 internship opportunities** in:
-- 🔧 **Embedded Systems / Firmware Engineering**
-- 🖥️ **Hardware Engineering / Systems Infrastructure**
-- 💻 **Software Engineering** (Backend, Full-stack)
-- 🤖 **Machine Learning / Computer Vision**
-- 🏥 **HealthTech / Biomedical Engineering**
-
-**Authorized to work in the U.S.** (F-1 OPT/CPT eligible)
-
----
-
-## 🌟 Beyond the Code
-
-- 📝 **Content Editor** @ The Tower (Georgia Tech's undergraduate research journal)
-- 🎖️ Former ** Chapter President** of Phi Theta Kappa Honor Society (100+ members)
-- 🌐 Former **President** of International Student Ambassadors
-- 🎓 **Math & Science Tutor** for underserved students through TRIO program
-
----
-
-<div align="center">
-  
-*"Building technology that matters, one commit at a time"* 💻✨
-
-</div>
+[Portfolio](https://carolinesong-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/itscarolinesong/) · [ysong639@gatech.edu](mailto:ysong639@gatech.edu)
